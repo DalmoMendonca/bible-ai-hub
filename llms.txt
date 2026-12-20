@@ -1,0 +1,6 @@
+# Bible AI Hub — Bible Study and Sermon Preparation Tools
+
+Explore AI-assisted tools for Scripture study, sermon preparation and teaching.
+
+- [Application](https://bible.dalmo.ai/)
+- [Project collection](https://dalmo.ai/projects/)
